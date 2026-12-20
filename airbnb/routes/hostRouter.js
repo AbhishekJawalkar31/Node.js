@@ -10,6 +10,7 @@ hostRouter.get("/host/add-home", (req, res, next) => {
 })
 
 hostRouter.post("/host/add-home", (req, res, next) => {
+  console.log(`Registered home: `,req.body.houseName)
   res.sendFile(path.join(rootDir, 'views', 'homeAdded.html'))
 })
 
