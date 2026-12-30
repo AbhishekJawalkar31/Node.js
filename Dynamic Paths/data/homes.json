@@ -1,0 +1,18 @@
+[
+  {
+    "id": "0",
+    "houseName": "Utsav",
+    "price": "1299",
+    "location": "Ghaziabad",
+    "rating": "4",
+    "photoUrl": "asdf"
+  },
+  {
+    "id": "1",
+    "houseName": "Second House",
+    "price": "999",
+    "location": "Ghaziabad",
+    "rating": "4",
+    "photoUrl": "asdf"
+  }
+]
